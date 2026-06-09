@@ -1,0 +1,6 @@
+{
+  "name": "EstatePremium",
+  "description": "An ultra-premium real estate platform featuring curated luxury listings, virtual tour scheduling, neighborhood guides, and stylized interactive mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
